@@ -42,7 +42,7 @@ process.stdout.write(`${theAverage} \t`)
 console.log()
 }
 process.stdout.write("Quiz average: ")
-let bestQuiz = 0
+let bestQuiz = 0kkkh
 let bestQuizIndex = 0
 for(let index = 0; index < quizes.length;index++ ){
 sum = 0
