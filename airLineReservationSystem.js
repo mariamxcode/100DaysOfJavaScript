@@ -33,7 +33,7 @@ if(seats[index] == false){
 seats[index] = true
 economyCounter++;
 }else{
-let option = prompt("Would you like to be placed in economy Class : Y/N")
+let option = prompt("Would you like to be placed in First Class : Y/N")
 if(option == "Y"||option == "y"){
 for(let index = seats.length/2 ; index < seats.length; index++){
 if(seats[index]== false){

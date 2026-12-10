@@ -25,11 +25,13 @@ process.stdout.write(` QZ${number} \t`)
 }
 process.stdout.write("AVG\t")
 console.log()
-for(let  number = 0; number < studentNumber; number++){
+for(let  number = 0; number < quizes.length; number++){
+if(number < studentNumber ){
 process.stdout.write(`Student ${Number(number+1)} `)
+}
 sum=0
 counter = 0
-for(let inner = 0; inner < quizes[number].length; inner ++){
+for(let inner = 0; inner <quizQuantities; inner ++){
 process.stdout.write(`${quizes[number][inner]} \t`)
 sum+=quizes[number][inner]
 counter++;
@@ -46,8 +48,8 @@ for(let index = 0; index < quizes.length;index++ ){
 sum = 0
 counter = 0
 
-for(let inner = 0; inner <  quizes[index].length; inner++){
-sum+=quizes[index][index]
+for(let inner = 0; inner <  quizQuantities; inner++){
+sum+=quizes[index][inner]
 counter++
 }
 process.stdout.write(` QZ${index+1}:`)
